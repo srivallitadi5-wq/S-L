@@ -1,0 +1,6 @@
+{
+  "name": "Sorel & Loom",
+  "description": "Curated clothing, leather accessories, and fine jewelry with a sleek editorial catalog and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
